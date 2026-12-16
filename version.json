@@ -1,0 +1,8 @@
+{
+  "versionCode": 61,
+  "versionName": "1.1-fix58",
+  "sha256": "b9283bc1892b8c16c7f3b7e68a88574cee92f1d8932c044758e5228d75ce7f60",
+  "sizeBytes": 4007733,
+  "apkUrl": "https://github.com/coucou23333/capsule-bar-fuel-percent/releases/latest/download/capsule-bar.apk",
+  "notes": "油量读数条采用 0–100% 燃油百分比并与电量轨道等长；新增应用内检查更新、下载、SHA-256 校验和系统安装确认。首次从旧版升级需手动安装此基线包。"
+}
