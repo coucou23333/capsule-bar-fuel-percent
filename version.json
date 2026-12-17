@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "1.1-fix69",
-  "sha256": "0a90820f2e7b48f722cf7bac81204a3d117eb5ca495721f4ce53e5c2f05df363",
+  "versionCode": 75,
+  "versionName": "1.1-fix72",
+  "sha256": "daf696dd447b63da999e6a425c4e04d77dedc9910a3dcf05d1a64be09eec30b2",
   "sizeBytes": 4024175,
   "apkUrl": "https://github.com/coucou23333/capsule-bar-fuel-percent/releases/latest/download/capsule-bar.apk",
-  "notes": "修复切换车型后档位显示错乱：切换车型时自动清除旧车型的档位映射，按新车型默认映射显示。取消字体自定义，胶囊字号保持原版。保留车型切换、10 位激活码、老用户免激活、油量百分比和应用内更新。"
+  "notes": "胶囊布局优化：电量与油量进度条改为与图标+数值等宽；档位、电量、油量、时间间距加宽；背景右端拉长，时间不再被压住。档位校准改为按车型分别保存，切换车型互不影响。已取消字体自定义，字号保持原版。车型属性数据未改动。"
 }
