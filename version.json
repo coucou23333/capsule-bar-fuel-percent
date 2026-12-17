@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "1.1-fix58",
-  "sha256": "b9283bc1892b8c16c7f3b7e68a88574cee92f1d8932c044758e5228d75ce7f60",
-  "sizeBytes": 4007733,
+  "versionCode": 70,
+  "versionName": "1.1-fix67",
+  "sha256": "84f044952bcb56ee732c0225fe3e08b49fcfdae88632efc85dfca5b0d2f1789d",
+  "sizeBytes": 4028271,
   "apkUrl": "https://github.com/coucou23333/capsule-bar-fuel-percent/releases/latest/download/capsule-bar.apk",
-  "notes": "油量读数条采用 0–100% 燃油百分比并与电量轨道等长；新增应用内检查更新、下载、SHA-256 校验和系统安装确认。首次从旧版升级需手动安装此基线包。"
+  "notes": "胶囊字体大小调节范围调整为 60%–110%：胶囊背景宽度、高度、图标、间距、进度条与主界面排版全部保持不变，同时保证文字放大后不会相互重叠。保留车型切换、10 位激活码、老用户免激活、油量百分比和应用内更新。"
 }
