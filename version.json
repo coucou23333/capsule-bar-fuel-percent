@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "1.1-fix67",
-  "sha256": "84f044952bcb56ee732c0225fe3e08b49fcfdae88632efc85dfca5b0d2f1789d",
-  "sizeBytes": 4028271,
+  "versionCode": 72,
+  "versionName": "1.1-fix69",
+  "sha256": "0a90820f2e7b48f722cf7bac81204a3d117eb5ca495721f4ce53e5c2f05df363",
+  "sizeBytes": 4024175,
   "apkUrl": "https://github.com/coucou23333/capsule-bar-fuel-percent/releases/latest/download/capsule-bar.apk",
-  "notes": "胶囊字体大小调节范围调整为 60%–110%：胶囊背景宽度、高度、图标、间距、进度条与主界面排版全部保持不变，同时保证文字放大后不会相互重叠。保留车型切换、10 位激活码、老用户免激活、油量百分比和应用内更新。"
+  "notes": "修复切换车型后档位显示错乱：切换车型时自动清除旧车型的档位映射，按新车型默认映射显示。取消字体自定义，胶囊字号保持原版。保留车型切换、10 位激活码、老用户免激活、油量百分比和应用内更新。"
 }
